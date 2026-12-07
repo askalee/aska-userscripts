@@ -12,6 +12,7 @@ This project adopts a lightweight architecture by directly maintaining native `.
 | :--- | :--- | :--- |
 | **[github-commit-mermaid](scripts/github-commit-mermaid/)** | Renders Mermaid diagrams within commit messages on GitHub commit detail pages | [Install](https://raw.githubusercontent.com/askalee/aska-userscripts/main/scripts/github-commit-mermaid/github-commit-mermaid.user.js) |
 | **[github-pr-filetree-diffstat](scripts/github-pr-filetree-diffstat/)** | Shows per-file line counts and PR totals excluding generated files | [Install](https://raw.githubusercontent.com/askalee/aska-userscripts/main/scripts/github-pr-filetree-diffstat/github-pr-filetree-diffstat.user.js) |
+| **[github-billing-usage-forecast](scripts/github-billing-usage-forecast/)** | Forecasts end-of-period Compute usage on GitHub Billing and warns about potential overages | [Install](https://raw.githubusercontent.com/askalee/aska-userscripts/main/scripts/github-billing-usage-forecast/github-billing-usage-forecast.user.js) |
 | **[example-script](scripts/example-script/)** | Boilerplate template for creating new userscripts | [Install](https://raw.githubusercontent.com/askalee/aska-userscripts/main/scripts/example-script/example-script.user.js) |
 
 ---
