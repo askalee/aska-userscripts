@@ -11,6 +11,7 @@ This project adopts a lightweight architecture by directly maintaining native `.
 | Script | Description | Install |
 | :--- | :--- | :--- |
 | **[github-commit-mermaid](scripts/github-commit-mermaid/)** | Renders Mermaid diagrams within commit messages on GitHub commit detail pages | [Install](https://raw.githubusercontent.com/askalee/aska-userscripts/main/scripts/github-commit-mermaid/github-commit-mermaid.user.js) |
+| **[github-pr-filetree-diffstat](scripts/github-pr-filetree-diffstat/)** | Shows per-file line counts and PR totals excluding generated files | [Install](https://raw.githubusercontent.com/askalee/aska-userscripts/main/scripts/github-pr-filetree-diffstat/github-pr-filetree-diffstat.user.js) |
 | **[example-script](scripts/example-script/)** | Boilerplate template for creating new userscripts | [Install](https://raw.githubusercontent.com/askalee/aska-userscripts/main/scripts/example-script/example-script.user.js) |
 
 ---
