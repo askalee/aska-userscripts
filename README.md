@@ -10,6 +10,7 @@ This project adopts a lightweight architecture by directly maintaining native `.
 
 | Script | Description | Install |
 | :--- | :--- | :--- |
+| **[github-mermaid-viewer](scripts/github-mermaid-viewer/)** | Opens Mermaid diagrams from GitHub issues and PRs in a separate window | [Install](https://raw.githubusercontent.com/askalee/aska-userscripts/main/scripts/github-mermaid-viewer/github-mermaid-viewer.user.js) |
 | **[github-commit-mermaid](scripts/github-commit-mermaid/)** | Renders Mermaid diagrams within commit messages on GitHub commit detail pages | [Install](https://raw.githubusercontent.com/askalee/aska-userscripts/main/scripts/github-commit-mermaid/github-commit-mermaid.user.js) |
 | **[github-pr-filetree-diffstat](scripts/github-pr-filetree-diffstat/)** | Shows per-file line counts and PR totals excluding generated files | [Install](https://raw.githubusercontent.com/askalee/aska-userscripts/main/scripts/github-pr-filetree-diffstat/github-pr-filetree-diffstat.user.js) |
 | **[github-billing-usage-forecast](scripts/github-billing-usage-forecast/)** | Forecasts end-of-period Compute usage on GitHub Billing and warns about potential overages | [Install](https://raw.githubusercontent.com/askalee/aska-userscripts/main/scripts/github-billing-usage-forecast/github-billing-usage-forecast.user.js) |
@@ -28,6 +29,9 @@ userscripts/
 ├─ package.json                                       # Minimal project metadata
 ├─ .gitignore                                         # Git ignore rules
 └─ scripts/
+   ├─ github-mermaid-viewer/                          # GitHub Issue/PR Mermaid viewer
+   │  ├─ github-mermaid-viewer.user.js
+   │  └─ README.md
    ├─ github-commit-mermaid/                          # GitHub Commit Mermaid renderer
    │  ├─ github-commit-mermaid.user.js
    │  └─ README.md
